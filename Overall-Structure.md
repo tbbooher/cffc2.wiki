@@ -8,13 +8,6 @@ This drop down should include Staff, Contact and Location.  Location assuming th
 
 ## Location
 
-## dropin costs:
-
-In town for a visit and looking for a place to workout?  Drop-ins from other affiliates are welcome. There is no need to sign up in advance or reserve a spot, just show up to a class that fits your schedule.
-
-The charge to drop into our CrossFit classes is $20 per group CrossFit session, or $30 with a t-shirt.
-
-The charge to drop into our yoga classes is $13 per yoga session.
 Put the map here.
 
 # Get Started
