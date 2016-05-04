@@ -2,6 +2,14 @@
 
 This drop down should include Staff, Contact and Location.  Location assuming that we are moving the map off of the front page.  I like having the map there but Brian brought up a good point about trying to scroll over it.  Also, will members have an option on their mobile devices of just going directly to the WOD without having to see all the glitzy shit that newcomers will want to see?
 
+## Staff
+
+## Contact
+
+## Location
+
+Put the map here.
+
 # Get Started
 
 This should be the big green button that takes people to our content page describing all of our different programs and explains them in detail.  I'm going to clean it up a lot compared to what we have now (to include sign up links).  I'd also like to include a BIG GREEN button on the Get Started page at the very top that will take people directly to the Wodify sign up link that we have in place.  Maybe this tab should be renamed so that people understand that it's a "get started / our programs" type page???
@@ -27,3 +35,35 @@ Group classes offer individuals the opportunity to improve mobility, learn how t
 # Schedule & Fees
 
 Should drop down to reveal links to Schedule, Prices, Drop Ins.
+
+# Backup
+
+## Stuff we might want:
+
+### What is CrossFit?
+
+CrossFit is a strength and conditioning program that incorporates constantly varied, functional fitness while performing at high intensity.  It is the principal program used by many police academies, tactical operations teams, military units, martial artists, fire fighters, and hundreds of elite and professional athletes.
+
+CrossFit delivers a fitness program that is broad, general, and inclusive.  Our specialty is not specializing, and the benefits can be seen in combat, survival, sports, and life in general.
+
+The CrossFit program is designed for universal scalability, making it applicable for any committed individual regardless of experience.  Whether you are accustomed to sitting at a desk all day or combating enemies in the field, we've got you covered. We use the same routines and programs across the board, but scale load and intensity to meet all skill levels and fitness goals.
+
+" title="Check out our promotional video here. ">
+
+">Check out our promotional video here.
+
+### Testimonials
+
+"After years of running injuries, to include hip surgery, I knew I needed to incorporate strength training in my workouts, and a normal gym wasn't going to cut it.  I've been doing CrossFit for almost a year and haven't had a single injury.  I've cut race times on both my 5K and 10 milers. The group atmosphere holds me accountable and encourages me to push myself in ways I didn't think possible.  The coaches are AWESOME - working with each individual, ensuring proper form and technique to prevent injury and maximize performance.   I can't imagine going back to my old workouts."
+
+ 
+"After three years of gaining weight due to an exercise regimen that primarily consisted of 16-oz curls and Buffalo wing deadlifts, I finally decided to do something about it. I had heard some good things about CrossFit and decided to give it a try. A few classes was all it took to get me hooked.
+
+In the words of a colleague that didn’t recognize me recently, the transformation has been “profound.” I’ve lost almost 25 pounds (and counting!) in five months of CrossFit along with a (mostly) Paleo diet. At almost 40, I’m stronger than I’ve ever been in my life and can do things I never imagined I could.
+
+While I’ve worked hard, I couldn’t have done it without the coaches. Each one is an inspiration and a great teacher who wants to help you succeed. Thanks, CrossFit!"
+
+ 
+“I started CrossFit over two years ago with zero level of fitness going in.  I had never been much of a runner but my husband was training for his first marathon and I kept thinking if he can go out and run for hours at a time, I can spend one hour at the gym doing something for me.  When I started at CrossFit, I used the black band for pullups on my first mini-Cindy and ran a 5K in 45 minutes.  In a short amount of time, CrossFit made me stronger both physically and mentally - giving me the confidence to achieve fitness goals I never thought possible for me.  Within a year, my 5K time was down to 29 minutes and I have run three half-marathons.  I just recently completed my first marathon and owe so much of it to the CrossFit methodology and the great coaching staff at CrossFit Adaptation and CrossFit Falls Church, who taught me I CAN physically achieve what I set out to do.”
+
+### ??
