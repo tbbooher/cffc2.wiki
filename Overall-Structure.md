@@ -66,7 +66,6 @@ The CrossFit program is designed for universal scalability, making it applicable
 
 "After years of running injuries, to include hip surgery, I knew I needed to incorporate strength training in my workouts, and a normal gym wasn't going to cut it.  I've been doing CrossFit for almost a year and haven't had a single injury.  I've cut race times on both my 5K and 10 milers. The group atmosphere holds me accountable and encourages me to push myself in ways I didn't think possible.  The coaches are AWESOME - working with each individual, ensuring proper form and technique to prevent injury and maximize performance.   I can't imagine going back to my old workouts."
 
- 
 "After three years of gaining weight due to an exercise regimen that primarily consisted of 16-oz curls and Buffalo wing deadlifts, I finally decided to do something about it. I had heard some good things about CrossFit and decided to give it a try. A few classes was all it took to get me hooked.
 
 In the words of a colleague that didn’t recognize me recently, the transformation has been “profound.” I’ve lost almost 25 pounds (and counting!) in five months of CrossFit along with a (mostly) Paleo diet. At almost 40, I’m stronger than I’ve ever been in my life and can do things I never imagined I could.
@@ -100,3 +99,12 @@ No, you are not required to sign up for group classes, yoga, or Olympic lifting 
 <h3>What is a Tabata?</h3>
 
 Tabata is a work and rest interval sequence used in some of our workouts.  For twenty seconds do as many reps of the assigned exercise as you can - then rest 10 seconds.  Repeat this seven more times for a total of 8 intervals, 4 minutes total exercise.
+
+### Private Classes
+
+<p>Our private classes offer a more tailored approach to fitness, where the coaches strive to help members achieve their fitness goals through an individually designed program.  Whether you’re looking to lose weight, improve technique, increase strength, or get faster, the coaching staff at CrossFit Falls Church can help you achieve your goals faster.</p>
+<p>Private coaching is an extremely effective and efficient way to reach your individual fitness goals.  Your coach will work with you to identify your fitness goals, assess your current fitness and mobility levels, and then design a program targeted at improving your weaknesses and maximizing your strengths to help you achieve your goals as quickly as possible.</p>
+<p>Private coaching offers individuals the opportunity to improve mobility, learn how to properly warm up before a workout, focus on skills and exercises aimed at deficiencies and strengths, get in a workout based on individual needs, and learn how to apply post-workout techniques to recover quickly.</p>
+<p>Private coaching may be right for you if you are training for a specific event, have significant health limitations, have not been exercising for an extended period of time, or if you just prefer the individual attention and accountability.</p>
+<p>Private coaching is offered as both one-on-one or groups of two or three.
+Please email us <a href="mailto:info@crossfitfallschurch.com?subject=Private%20Coaching">here</a> to get started with private coaching today.</p>
